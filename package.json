@@ -1,0 +1,22 @@
+{
+  "dependencies": {
+    "@fontsource/alegreya": "^5.3.1",
+    "@fontsource/cinzel": "^5.3.1",
+    "@fontsource/pixelify-sans": "^5.3.1",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
+    "vite": "^7.3.8"
+  },
+  "name": "darkwind-depths",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.js",
+    "test:browser": "node tests/browser.mjs"
+  }
+}

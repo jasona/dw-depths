@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#090c11" />
+    <link rel="icon" href="/crest.svg" />
+    <title>Darkwind Depths</title>
+  </head>
+  <body>
+    <canvas id="scene" aria-label="Darkwind City dungeon"></canvas>
+    <div id="veil"></div>
+    <div id="intro">
+      <img id="emblem" src="/crest.svg" alt="" />
+      <h1>Darkwind</h1>
+      <div id="depths"><i></i>Depths<i></i></div>
+      <blockquote>“I carried one charter.<br />I remember both deliveries.”</blockquote>
+      <button id="start">
+        <svg viewBox="0 0 24 24"><path d="M4 21 20 5l1-3-4 1L2 19m6-1-3-3m-2-3 9 9" /></svg>Start expedition
+        <kbd>Enter</kbd>
+      </button>
+      <div id="guide"></div>
+    </div>
+    <div id="hud" hidden>
+      <div id="vitals">
+        <div id="hearts"></div>
+        <div id="wallet"></div>
+      </div>
+      <div id="location"><strong></strong><span></span></div>
+      <div id="map"><canvas width="226" height="160"></canvas></div>
+      <div id="boss"></div>
+      <div id="prompt"></div>
+      <div id="note"></div>
+    </div>
+    <div id="panel" hidden>
+      <section>
+        <img src="/crest.svg" alt="" />
+        <h2></h2>
+        <article></article>
+        <nav></nav>
+        <small></small>
+      </section>
+    </div>
+    <aside>
+      <button id="pause" hidden title="Pause" aria-label="Pause">
+        <svg viewBox="0 0 24 24"><path d="M8 4v16m8-16v16" stroke-width="4" /></svg>
+      </button>
+      <button id="sound" title="Toggle sound" aria-label="Toggle sound">
+        <svg viewBox="0 0 24 24">
+          <path d="M3 9h4l6-5v16l-6-5H3z" />
+          <path class="on" d="M16 8q4 4 0 8m3-11q7 7 0 14" />
+          <path class="off" d="m16 9 6 6m0-6-6 6" />
+        </svg>
+      </button>
+      <button id="fullscreen" title="Fullscreen" aria-label="Toggle fullscreen">
+        <svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></svg>
+      </button>
+    </aside>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,78 @@
+Create DARKWIND DEPTHS, a single-player 3D isometric dungeon action game for the browser built with Three.js. The player controls a lone mortal adventurer carrying a burning torch in one hand and a sword in the other. Fight through the foundations of Darkwind City, uncover a counterfeit rite and bring its victims home.
+
+PLAYER CONTROL
+
+Open on a live view of the first room with the title DARKWIND DEPTHS, a short control guide and a Start prompt. Flames flicker, water ripples and the hero breathes. Wait for an explicit Start action before combat, damage or gameplay timers begin. Dismiss the title on Start and consume that input so it cannot also swing the sword.
+
+The player alone directs the hero. Never play a demo, take control after inactivity, choose a target, navigate, attack, dodge, drink a potion, buy an upgrade, interact, descend or restart on the player's behalf. Idle input leaves the hero standing still. Enemies remain dangerous during active play. Pause on loss of focus, clear held inputs and require an explicit Resume.
+
+- Move with WASD or the arrow keys, relative to the screen. Face the direction of travel and retain the last facing when stopped. Use the left stick on a gamepad.
+- Press Space / X to swing the sword, Shift / B to dodge, F / Y to sweep the torch and Q / right bumper to drink a potion.
+- Press E / A to interact with the nearby highlighted object, including a chest, clue, lock, shrine or staircase. Show which object will respond. Walking onto stairs never changes floors.
+- Use Enter / A to start or confirm, movement controls to navigate choices, Escape / Menu to pause or resume and Escape / B to leave a menu. Freeze combat during menus. Show prompts for the active device using standard Xbox-style gamepad labels.
+
+DARKWIND AND THE SIXTH PLACE
+
+Adapt the sample campaign in darkwind-world-bible.md, The Sixth Place, into a compact dungeon expedition. The route, encounters and props below are specific to this game. Include all necessary story content in the game.
+
+On Geshtei, nearly eighteen centuries after the first Dark Wind, Darkwind City still stands on the bay where survivors of the Clade Wars met. The assembly marked the beginning of the Age of Immortals. The Immortals built a city open to all, including descendants of former enemies. Someone is using the city's own seal to turn strangers away.
+
+Give the player a job from the Quest Hall at the old crossroads. A courier remembers delivering two incompatible versions of a charter. A clerk has used one to deny shelter to new arrivals. Show the courier's words on the Start screen, “I carried one charter. I remember both deliveries.” On Start, display “Find the seal mould beneath the wharf.”
+
+Tell the story through rooms, short first-person testimony and objects the player can examine by torchlight. Keep the action moving. Put longer evidence in a journal accessible from Pause. Make each discovery change something the player can see or do.
+
+THE DESCENT
+
+Build six connected depths with a clear route through each. Vary the layout, side rooms, traps and enemy groups between runs while keeping the following landmarks and clues in order.
+
+1. Darkwind City sewers. Tide marks stripe the masonry under the wharf. Giant rats scatter around broken cargo. Find a seal mould beside fresh wax and a discarded copy of the charter. Its impression matches the seal on the order denying shelter.
+2. Sorrowmere Graveyard. Descend through flooded burial vaults where skeletal sentries guard a storeroom. Recover a rubbing of the earlier charter from a mason's chest. In the journal, let the player align the two copies so the player can see the added restriction beneath the same seal.
+3. The copying rooms. Find a living witness behind iron bars who repeats the courier's exact words. Defeat the iron-clad Gaoler, take the cell key and free the witness. They mark the way to the Confluence road.
+4. The Confluence road. Follow old stonework beneath the city's oldest streets. Trace fresh cart tracks to a concealed workshop. Find a ledger recording payments for witnesses and repeated attempts to make them remember the same delivery.
+5. The imitation chambers. Hot brass clamps and fresh chisel scars interrupt the cold foundations. Break the restraints on unstable copies of living people. Let the player recognize and free captives by matching their tags to the ledger. Keep rescued people safe from combat and out of the kill count.
+6. The Founding Scar. A basin reflects the open bay before the city existed. Banners stir while dust and the hero's cloak stay still. A doorway bears the outline of a crown removed while the stone was soft. Fight the Ritekeeper, the mortal behind the present-day operation, among the imitation devices. Use the torch to reveal the fresh wax binding each device, then cut the bindings to interrupt the rite. Beyond the fight, glimpse the Uncrowned Witness at the deepest surviving memory. Leave the sixth place unnamed.
+
+After stopping the rite, let the player decide what happens to its instructions. Publish them, seal them under divided custody or destroy them while preserving the testimony. Show a short playable return to the shelter. The clerk strikes out the false restriction, the doors open and the courier and rescued witnesses enter. Show who holds the records as a result of the player's choice.
+
+Offer an explicit choice to end the expedition or continue into endless side passages beneath the city with the same equipment. Vary the environments and increase the challenge, with another boss every third depth. Keep the shelter open and the case settled. Never repeat the founding scene or invent a succession of deeper founding chambers.
+
+Respect the world's uncertainties. The evidence proves a recent crime. The Scar confirms a transformation occurred, but the exact rite, Gaea's presence and the identity of the sixth place remain open. Keep the Uncrowned Witness out of combat. Leave Alarian's role, the cause of the Dark Wind and its next appearance unknown. Mitra and Set work through priests and Immortals. Give people individual loyalties regardless of ancestry.
+
+COMBAT AND PROGRESSION
+
+Build a clearly readable adventurer with a hooded cloak, worn armour, a raised torch and a sword. Animate a proper walk cycle, torch sway, directional dodge roll, hit flinch and three-hit sword combo. Time successive attack presses to chain the strikes. Give each blow a distinct arc, reach and recovery. A close torch sweep makes rats and slimes recoil. Holding the torch near a forged impression reveals warm glints in new wax so the player learns the same visual clue used in the final fight.
+
+- Skeletal sentries telegraph heavy swings and block from the front. Dodge behind them or punish their recovery.
+- Giant rats rush in packs, dart out and circle for another pass.
+- Slimes hop slowly and split into two smaller creatures when struck. Small slimes cannot split again.
+- The Gaoler winds up a chain sweep and charges in a straight line. The Ritekeeper projects attacks through the imitation devices. Telegraph the danger on the floor and give the player time to evade. Each boss has a visible health bar and clear openings for counterattacks.
+
+Keep enemies active in combat rooms and most corridors. They patrol, notice the hero, navigate around obstacles and attack. Give each a readable silhouette, faint rim light and a small glint in the eyes. Allow quiet space around witnesses, shrines and story discoveries. Keep the opening spawn safe until the player starts.
+
+Make hits land with brief hit-pause, restrained camera shake, a white flash, knockback, sparks or bone chips and crisp sound. Leave bones and goo on the floor for a while. Gold spills out and pulls toward the hero at close range. Chests and kills also yield potions. Display the potion count and only consume a potion when the player requests healing and has missing health.
+
+Build short corridors and rooms in code. Include rough stone-block walls, cracked flagstones, moss, reflective puddles, wooden doors, barred cells, pillars, stairs, rubble, barrels, crates, bones, cobwebs, banners and chests. Spike plates and swinging blades hurt enemies and the hero alike. Respect solid geometry, locked doors and other bodies during movement, rolls and knockback. Validate that keys, required clues, captives and exits are reachable in every generated layout. Never place a key behind its own lock.
+
+Aim for one to two minutes of active play per typical floor, with no time limit. Find the key and complete the local objective to open the way down. Clearly signal any remaining requirement at the exit. Between depths, offer a wayside shrine maintained by Mitran attendants. Let the player spend gold on extra hearts, a stronger sword or a brighter torch with a wider light pool. Show the cost and effect before purchase and allow the player to leave without buying anything.
+
+On death, show depth reached, monsters slain and witnesses rescued. Wait for the player to choose New Run or Return to Title. Ending the expedition also waits for an explicit choice. A new run resets inventory, upgrades, objectives and world state.
+
+ART DIRECTION
+
+Use a dark, gritty miniature-diorama aesthetic. Follow the hero smoothly from a classic elevated three-quarter angle with an orthographic or long-lens perspective camera. Frame one room close enough to fill most of the screen, with the hero about one tenth of the screen height. Cut down or fade foreground walls and pillars that would conceal the hero, nearby threats or an attack warning. Keep their collision intact.
+
+Make light the star. The hero's flickering torch casts real moving shadows from pillars, crates, bars and monsters across floors and walls. Give every room two to four burning wall torches or braziers with visible flames and generous pools of warm amber light. Let embers rise from every flame and dust drift in the beams. Contrast them with occasional cold accents such as moonlight through a grate or the bay reflected in the Scar. Deepen the shadows as the player descends. Keep enough cool ambient light to read silhouettes and the shape of blue-grey stone. Preserve local contrast and avoid a uniform navy or grey wash.
+
+Render to a target at about half resolution with nearest filtering. In a full-screen post-process, use subtle ordered Bayer dithering across many tonal levels so it reads as fine texture in gradients while retaining colour. Add a gentle depth-aware tilt-shift blur limited to the top and bottom edges. Keep a wide horizontal band through the hero and the surrounding fight razor sharp. Finish with a soft vignette and light film grain. Avoid screen-door patterns, full-screen fog, glow washes, smeared bloom, saturated colours, glossy plastic and stained-glass effects.
+
+HUD, SOUND AND DELIVERY
+
+Fill the window and resize cleanly. Use a crisp, legible pixel font. Keep the HUD small with health hearts, potions, gold, depth, key status and monsters slain. Show a brief objective update on a discovery or unlock and a compact interaction prompt when in reach. Keep text out of the combat area. Make current objectives, evidence, controls and sound settings available from Pause.
+
+Synthesize audio with Web Audio. Include footsteps on stone, torch crackle, sword swings and impacts, monster cries, coins, locks, stairs and a low dungeon drone. Let the player hear the bay through sewer grates and the same waves at the Scar's basin. Enable audio on a supported user gesture such as Start. If the browser still blocks sound, keep the game playable and offer a small sound toggle. Include mute.
+
+Expose window.__game.state() for tests. Return the current mode (title, playing, paused, shrine, decision, return, dead or complete), hero position, facing, health, potion count, depth, gold, slain count, key status, current objective, evidence collected, witnesses rescued, upgrades and the player's decision. Expose window.__game.act(name, args) to simulate individual player inputs through the normal controls and collision rules. Never run test actions on a timer.
+
+Deliver a complete web project. Organize pages, code, styles, story data, shaders and assets in separate files as needed. Include instructions for running the game locally and for any build steps. Keep the game playable offline after setup by serving all dependencies and assets locally. Target smooth 60 fps and zero console errors.
+
+Verify that waiting on the title never begins a run, an idle hero never acts on the player's behalf even after 60 seconds, pausing freezes the world, and death and completion screens remain until the player chooses what to do. Check that both keyboard and gamepad can complete every required interaction, including the final decision.
